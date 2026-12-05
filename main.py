@@ -1,4 +1,5 @@
 """Write a one-line apology from an AI agent that fixed the wrong bug."""
+# Keep the tone accountable, specific, and brief.
 
 import os
 
